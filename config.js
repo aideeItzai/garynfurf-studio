@@ -5,7 +5,7 @@
 window.GF_CONFIG = {
   // 1) Pega aquí la URL /exec de tu implementación Web App de Codigo.gs v2.2.1
   //    Ejemplo: 'https://script.google.com/macros/s/AKfycb.../exec'
-  API_URL: 'https://docs.google.com/spreadsheets/d/1hFTVMIIwPKAdSW_qQPAnW6l61MQWRBe8YJ9pbISC-rY/edit?gid=176848198#gid=176848198',
+  API_URL: 'https://script.google.com/macros/s/AKfycbz8GzGTCPaxhlwWQlcjp3zdYLqiksqoorVH9I9_EU6LcqspVSuj8g6r9m2y8IxRjy6M/exec',
 
   // 2) Tu número de WhatsApp con lada internacional (México: 521 + 10 dígitos, sin espacios ni +)
   //    Ejemplo: '5215512345678'
