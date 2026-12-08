@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GarynFurf · Arte Visual, Tatuaje &amp; Tinta Escarlata</title>
+  <meta name="description" content="GarynFurf — Estudio de tatuaje custom, arte visual, pintura china (国画), caligrafitti y creación digital con IA. Reserva en fines de semana." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Grenze+Gotisch:wght@700;900&family=JetBrains+Mono:wght@500;700&family=Ma+Shan+Zheng&family=Montserrat:wght@400;600;700;800&family=UnifrakturMaguntia&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/garynfurf-theme.css" />
+</head>
+<body>
+  <!-- NAV -->
+  <header class="gf-nav">
+    <div class="gf-nav-inner">
+      <a href="index.html" class="gf-brand">
+        <span class="gf-seal-mini" title="Fénix / 凤">凤</span>
+        <div>
+          <span class="gf-brand-name">GarynFurf</span>
+          <span class="gf-brand-sub">Tattoo · 国画 · Magia &amp; IA</span>
+        </div>
+      </a>
+      <nav class="gf-nav-links">
+        <a href="#galeria">Obra</a>
+        <a href="#tarifas">Tarifas &amp; Reglas</a>
+        <a href="#agenda">Agenda</a>
+        <a href="#dinamicas">Dinámicas</a>
+        <a href="clientes.html" class="btn btn-ghost btn-sm">🔑 Acceso Clientes</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO · FÉNIX ESCARLATA (朱雀 · 凤凰) -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="hero-eyebrow">
+          <span>ESTUDIO DE ARTE VISUAL &amp; TATUAJE CUSTOM</span>
+          <span class="hero-cn-tag">国画 · 朱雀</span>
+        </div>
+        <h1 class="hero-title">GarynFurf</h1>
+        <p class="hero-subtitle">Tinta Escarlata, Caligrafitti, Magia &amp; Fénix en Piel</p>
+        <p class="hero-desc">
+          Piezas únicas concebidas como obra de arte: Lettering Chicano y gótico, Blackwork, Dark Realism,
+          Cover-ups botánicos, ilustración inspirada en <strong>国画 (Guóhuà)</strong> y entornos digitales con IA.
+          Sesiones enfocadas, limpias y sin prisas — únicamente fines de semana.
+        </p>
+
+        <div class="hero-pills">
+          <span class="pill pill-scarlett">🔥 Realismo &amp; Dark Realism</span>
+          <span class="pill">✒️ Caligrafitti · Chicano &amp; Gótico</span>
+          <span class="pill">🖌️ Arte Visual &amp; 国画</span>
+          <span class="pill">✦ Cover-ups Botánicos</span>
+          <span class="pill">⚡ Entornos IA &amp; Estudios B2B</span>
+        </div>
+
+        <div class="hero-actions">
+          <a href="#agenda" class="btn btn-scarlett">🔥 Ver Fechas Disponibles</a>
+          <a id="heroWaBtn" href="#tarifas" class="btn btn-ghost" target="_blank" rel="noopener">💬 Cotizar por WhatsApp</a>
+        </div>
+      </div>
+
+      <!-- Emblema Artístico Fénix Escarlata (朱雀 · 凤凰) + Geometría Arcana + Pincelada -->
+      <div class="phoenix-stage" aria-hidden="true">
+        <div class="phoenix-vertical-cn">凤凰涅槃 · 墨火之艺</div>
+        <svg class="phoenix-svg" viewBox="0 0 420 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="scarlettWing" x1="60" y1="60" x2="360" y2="360" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#f43f5e" />
+              <stop offset="48%" stop-color="#b81d2c" />
+              <stop offset="100%" stop-color="#5e0d16" />
+            </linearGradient>
+            <linearGradient id="goldArcane" x1="80" y1="40" x2="340" y2="380" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#eee7d8" stop-opacity="0.85" />
+              <stop offset="55%" stop-color="#c9a66b" stop-opacity="0.7" />
+              <stop offset="100%" stop-color="#b81d2c" stop-opacity="0.4" />
+            </linearGradient>
+          </defs>
+
+          <!-- Halo arcano exterior (magia / brújula celestial) -->
+          <circle cx="210" cy="210" r="184" stroke="url(#goldArcane)" stroke-width="1" stroke-dasharray="4 6" opacity="0.65" />
+          <circle cx="210" cy="210" r="164" stroke="#eee7d8" stroke-opacity="0.18" stroke-width="1.2" />
+          <polygon points="210,20 218,38 210,46 202,38" fill="#c9a66b" opacity="0.8" />
+          <polygon points="210,400 218,382 210,374 202,382" fill="#c9a66b" opacity="0.8" />
+          <polygon points="20,210 38,202 46,210 38,218" fill="#c9a66b" opacity="0.6" />
+          <polygon points="400,210 382,202 374,210 382,218" fill="#c9a66b" opacity="0.6" />
+
+          <!-- Pincelada circular Guóhuà / tinta abierta -->
+          <path d="M 96 108 A 148 148 0 1 1 118 332" stroke="#eee7d8" stroke-opacity="0.14" stroke-width="18" stroke-linecap="round" />
+          <path d="M 108 100 A 142 142 0 1 1 130 326" stroke="#b81d2c" stroke-opacity="0.22" stroke-width="6" stroke-linecap="round" />
+
+          <!-- Luna creciente mágica detrás del Fénix -->
+          <path d="M 248 92 A 64 64 0 1 0 248 200 A 48 48 0 1 1 248 92 Z" fill="#c9a66b" fill-opacity="0.16" stroke="#c9a66b" stroke-opacity="0.45" stroke-width="1" />
+
+          <!-- Silueta estilizada de Fénix Escarlata (朱雀 · 凤凰) en trazo caligráfico -->
+          <!-- Ala izquierda dinámica -->
+          <path d="M 205 198 C 165 150, 108 118, 62 128 C 98 152, 122 178, 146 202 C 110 184, 82 184, 58 200 C 98 206, 134 220, 174 232 Z" fill="url(#scarlettWing)" opacity="0.92" />
+          <!-- Ala derecha ascendente -->
+          <path d="M 218 194 C 254 136, 308 102, 360 112 C 322 142, 298 170, 274 198 C 314 176, 344 178, 366 196 C 324 204, 286 218, 244 232 Z" fill="url(#scarlettWing)" opacity="0.95" />
+          <!-- Cabeza, cresta de fuego y cuerpo central -->
+          <path d="M 210 116 C 224 128, 228 146, 218 164 C 232 176, 234 206, 214 242 C 194 210, 190 180, 204 162 C 194 146, 198 128, 210 116 Z" fill="#eee7d8" />
+          <path d="M 206 122 C 192 98, 174 92, 162 96 C 180 108, 188 122, 198 136" stroke="#e11d48" stroke-width="4" stroke-linecap="round" />
+          <path d="M 214 120 C 224 94, 240 86, 254 88 C 238 104, 228 118, 220 132" stroke="#c9a66b" stroke-width="3" stroke-linecap="round" />
+          <!-- Plumas de cola (trazos de pincel fluido) -->
+          <path d="M 210 238 C 192 278, 164 318, 128 352 C 166 332, 198 298, 212 266 C 224 306, 250 342, 288 364 C 264 322, 238 282, 224 238 Z" fill="url(#scarlettWing)" opacity="0.88" />
+          <path d="M 212 252 C 210 296, 206 338, 210 382" stroke="#c9a66b" stroke-width="2.2" stroke-linecap="round" opacity="0.8" />
+
+          <!-- Chispas y sigilos -->
+          <circle cx="130" cy="96" r="2.5" fill="#e11d48" />
+          <circle cx="302" cy="86" r="2.5" fill="#c9a66b" />
+          <circle cx="326" cy="272" r="3" fill="#e11d48" />
+          <circle cx="104" cy="274" r="2" fill="#eee7d8" />
+
+          <!-- Sello chino inferior dentro del emblema -->
+          <rect x="292" y="294" width="44" height="44" rx="4" fill="#b81d2c" transform="rotate(-8 314 316)" />
+          <rect x="297" y="299" width="34" height="34" rx="2" stroke="#0b0a0c" stroke-width="1.5" fill="none" transform="rotate(-8 314 316)" />
+          <text x="314" y="324" text-anchor="middle" fill="#0b0a0c" font-family="'Ma Shan Zheng', serif" font-size="24" transform="rotate(-8 314 316)">凤</text>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- BANNER DE ESTADO DE CONEXIÓN (solo visible si API_URL está vacío) -->
+  <div id="localPreviewBar" class="hidden" style="background:rgba(201,166,107,0.12);border-bottom:1px solid rgba(201,166,107,0.35);padding:10px 22px;font-size:12px;text-align:center;color:#eee7d8;">
+    ✦ <strong>Vista previa local activa:</strong> pega tu URL <code>/exec</code> de Apps Script en <code>config.js</code> para sincronizar tu agenda y tarifas en tiempo real desde UCA v2.2.
+  </div>
+
+  <!-- SECCIÓN 1 · GALERÍA MULTIVERTICAL -->
+  <section id="galeria" class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker"><span class="cn">艺 · 国画</span> <span>OBRA &amp; VERTICALES</span></div>
+          <h2 class="section-title">Tatuaje, Tinta &amp; Universos Visuales</h2>
+        </div>
+        <p class="section-sub">
+          Del tatuaje en piel y la pintura china al arte digital con IA y plataformas tecnológicas para otros estudios.
+        </p>
+      </div>
+
+      <div class="filter-bar" id="galleryFilters">
+        <button class="filter-btn active" data-cat="todos">Todo</button>
+        <button class="filter-btn" data-cat="tatuaje">Tatuaje</button>
+        <button class="filter-btn" data-cat="ilustracion">Ilustración &amp; 国画</button>
+        <button class="filter-btn" data-cat="ia">Arte IA &amp; Videojuegos</button>
+        <button class="filter-btn" data-cat="b2b">Estudios B2B</button>
+      </div>
+
+      <div class="gallery-grid" id="galleryGrid"></div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN 2 · TARIFAS TRANSPARENTES Y REGLAS OFICIALES (RN-01 a RN-06) -->
+  <section id="tarifas" class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker"><span class="cn">规 · 约</span> <span>TARIFAS CLARAS &amp; REGLAS DE RESERVA</span></div>
+          <h2 class="section-title">Sin Letras Chiquitas</h2>
+        </div>
+        <p class="section-sub">
+          Cobro transparente por sesión de hasta <strong>6 horas continuas</strong>. Lee con calma nuestras condiciones antes de apartar tu fecha.
+        </p>
+      </div>
+
+      <div class="pricing-grid" id="pricingGrid">
+        <div class="chamfer-card">Cargando tarifas oficiales...</div>
+      </div>
+
+      <div class="rules-banner">
+        <h3><span style="color:var(--scarlett-bright);">✦</span> REGLAS OBLIGATORIAS DEL ESTUDIO (LÉELAS ANTES DE RESERVAR)</h3>
+        <div class="rules-grid" id="rulesGrid"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN 3 · AGENDA EN VIVO (FINES DE SEMANA) -->
+  <section id="agenda" class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker"><span class="cn">日 · 期</span> <span>DISPONIBILIDAD EN VIVO</span></div>
+          <h2 class="section-title">Agenda de Fines de Semana</h2>
+        </div>
+        <p class="section-sub">
+          Sincronizada en tiempo real. Haz clic en cualquier fecha <strong>DISPONIBLE</strong> para abrir WhatsApp con tu mensaje prellenado.
+        </p>
+      </div>
+
+      <div class="month-tabs" id="monthTabs"></div>
+      <div class="dates-grid" id="datesGrid">
+        <div class="chamfer-card">Consultando fechas disponibles...</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN 4 · DINÁMICAS, RIFAS & REDES -->
+  <section id="dinamicas" class="section">
+    <div class="wrap">
+      <div class="pricing-grid">
+        <div class="chamfer-card" id="dinamicaCard">
+          <div class="price-vertical" id="dinEtiqueta">DINÁMICA · COMUNIDAD</div>
+          <h3 class="price-title" id="dinTitulo">Rifa Mensual · Sesión Custom</h3>
+          <p class="price-meta" id="dinDesc"></p>
+          <a id="dinBtn" href="#" target="_blank" rel="noopener" class="btn btn-scarlett">🔥 Participar</a>
+        </div>
+
+        <div class="chamfer-card">
+          <div class="price-vertical">¿YA TIENES CITA O APARTADO?</div>
+          <h3 class="price-title">Portal Privado de Clientes</h3>
+          <p class="price-meta">
+            Ingresa con el usuario y contraseña que te entregó GarynFurf para consultar el estatus de tu diseño,
+            tu anticipo del 30%, tu saldo pendiente, promociones disponibles o solicitar una reprogramación (con mínimo 48 hrs de aviso).
+          </p>
+          <a href="clientes.html" class="btn btn-silver">🔑 Entrar a Mi Portal</a>
+        </div>
+
+        <div class="chamfer-card">
+          <div class="price-vertical">CONSULTORÍA B2B · ESTUDIOS DE TATUAJE</div>
+          <h3 class="price-title">¿Tienes Estudio y Quieres Tu Propia Plataforma?</h3>
+          <p class="price-meta">
+            Diseñamos sitios web editoriales, agendas automatizadas, control financiero y asistentes IA a la medida para tatuadores y estudios independientes.
+          </p>
+          <a id="b2bWaBtn" href="#" target="_blank" rel="noopener" class="btn btn-ghost">⚡ Solicitar Asesoría B2B</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="gf-footer">
+    <div class="wrap">
+      <div class="gf-footer-cn">墨 · 凤 · 艺 · 魂</div>
+      <div id="socialLinks" style="display:flex;justify-content:center;gap:18px;margin-bottom:14px;flex-wrap:wrap;"></div>
+      <p><strong>GarynFurf</strong> · Estudio de Arte Visual, Tatuaje &amp; IA © 2026–2027</p>
+      <p style="margin-top:4px;font-size:11px;opacity:0.75;">Solo mayores de 18 años con identificación oficial y expediente sanitario firmado.</p>
+    </div>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="js/studio.js"></script>
+</body>
+</html>

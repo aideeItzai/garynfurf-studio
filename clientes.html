@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portal de Clientes · GarynFurf</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Grenze+Gotisch:wght@700;900&family=JetBrains+Mono:wght@500;700&family=Ma+Shan+Zheng&family=Montserrat:wght@400;600;700;800&family=UnifrakturMaguntia&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/garynfurf-theme.css" />
+</head>
+<body>
+  <header class="gf-nav">
+    <div class="gf-nav-inner">
+      <a href="index.html" class="gf-brand">
+        <span class="gf-seal-mini">凤</span>
+        <div>
+          <span class="gf-brand-name">GarynFurf</span>
+          <span class="gf-brand-sub">Portal Privado de Clientes</span>
+        </div>
+      </a>
+      <nav class="gf-nav-links">
+        <a href="index.html">← Volver al Escaparate</a>
+        <button id="btnLogout" class="btn btn-ghost btn-sm hidden">Cerrar Sesión</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- PANTALLA 1: LOGIN PRIVADO -->
+  <main id="viewLogin" class="auth-shell">
+    <div class="chamfer-card auth-card">
+      <div style="text-align:center;margin-bottom:22px;">
+        <span class="cn-seal" style="margin-bottom:12px;">约</span>
+        <h1 style="font-family:var(--font-display);font-size:34px;color:var(--bone);">Acceso Clientes</h1>
+        <p style="font-size:12.5px;color:var(--silver);margin-top:4px;">
+          Consulta el avance de tu diseño, tus pagos (30% / 70%), promociones y gestiona tus fechas.
+        </p>
+      </div>
+
+      <div id="loginAlert" class="alert hidden"></div>
+
+      <form id="loginForm">
+        <div class="form-group">
+          <label for="inpUser">Usuario</label>
+          <input id="inpUser" class="gf-input" type="text" placeholder="Ej. melisa" autocomplete="username" required />
+        </div>
+        <div class="form-group">
+          <label for="inpPass">Contraseña / PIN</label>
+          <input id="inpPass" class="gf-input" type="password" placeholder="••••••••" autocomplete="current-password" required />
+        </div>
+        <button id="btnLoginSubmit" type="submit" class="btn btn-scarlett" style="width:100%;margin-top:6px;">
+          🔑 Ingresar a Mi Espacio
+        </button>
+      </form>
+
+      <p style="font-size:11.5px;color:var(--silver-muted);text-align:center;margin-top:18px;">
+        ¿Aún no tienes acceso? Solicita tu usuario y clave a GarynFurf al confirmar tu cita.
+      </p>
+    </div>
+  </main>
+
+  <!-- PANTALLA 2: PORTAL AUTENTICADO DEL CLIENTE -->
+  <main id="viewPortal" class="hidden" style="padding:36px 0 70px;">
+    <div class="wrap">
+      <!-- Encabezado bienvenida -->
+      <div class="chamfer-card" style="margin-bottom:24px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;">
+        <div>
+          <div class="section-kicker" style="margin-bottom:4px;"><span class="cn">客 · 约</span> <span>EXPEDIENTE PRIVADO</span></div>
+          <h1 id="cliNombre" style="font-family:var(--font-display);font-size:34px;color:var(--bone);">—</h1>
+          <p id="cliMeta" style="font-size:12.5px;color:var(--silver);"></p>
+        </div>
+        <div id="cliExpedienteBadge"></div>
+      </div>
+
+      <div id="portalAlert" class="alert hidden"></div>
+
+      <!-- Proyectos / Piezas y Avance de Diseño 4 Fases -->
+      <div style="margin-bottom:32px;">
+        <h2 style="font-family:var(--font-display);font-size:28px;margin-bottom:14px;">✦ Mis Piezas &amp; Avance de Diseño</h2>
+        <div id="cliProyectos" class="pricing-grid"></div>
+      </div>
+
+      <!-- Mis Sesiones / Apartados + Botones Reprogramar (>=48h) / Cancelar -->
+      <div style="margin-bottom:32px;">
+        <h2 style="font-family:var(--font-display);font-size:28px;margin-bottom:6px;">🔥 Mis Citas &amp; Pagos</h2>
+        <p style="font-size:12.5px;color:var(--silver);margin-bottom:14px;">
+          Puedes solicitar reprogramación con mínimo <strong>48 horas de anticipación (RN-03)</strong> o cancelar (recuerda que el anticipo del 30% no es reembolsable, RN-02).
+        </p>
+        <div id="cliSesiones" class="pricing-grid"></div>
+      </div>
+
+      <!-- Historial de Pagos + Promociones Elegibles -->
+      <div class="pricing-grid">
+        <div class="chamfer-card">
+          <h3 style="font-family:var(--font-display);font-size:24px;margin-bottom:12px;">💳 Historial de Pagos Registrados</h3>
+          <div id="cliPagos" style="font-size:13px;color:var(--silver);"></div>
+        </div>
+        <div class="chamfer-card">
+          <h3 style="font-family:var(--font-display);font-size:24px;margin-bottom:12px;">🎁 Tarifas &amp; Promociones Disponibles para Ti</h3>
+          <div id="cliPromos" style="font-size:13px;color:var(--silver);"></div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- MODAL REPROGRAMAR / CANCELAR -->
+  <div id="changeModal" class="modal-backdrop hidden">
+    <div class="chamfer-card" style="width:100%;max-width:480px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;">
+        <h3 id="modalTitle" style="font-family:var(--font-display);font-size:26px;color:var(--bone);">Gestionar Cita</h3>
+        <button id="btnCloseModal" class="btn btn-ghost btn-sm">✕</button>
+      </div>
+
+      <div id="modalWarn" class="alert alert-warn"></div>
+
+      <form id="changeForm">
+        <input type="hidden" id="chgSesionId" />
+        <input type="hidden" id="chgTipo" />
+
+        <div id="chgFechaWrap" class="form-group">
+          <label for="chgNuevaFecha">Nueva fecha disponible (solo fines de semana)</label>
+          <select id="chgNuevaFecha" class="gf-select"></select>
+        </div>
+
+        <div class="form-group">
+          <label for="chgMotivo">Motivo / Comentario para GarynFurf</label>
+          <textarea id="chgMotivo" class="gf-textarea" rows="3" placeholder="Escribe brevemente el motivo del cambio o cancelación..." required></textarea>
+        </div>
+
+        <div style="display:flex;gap:10px;justify-content:flex-end;">
+          <button type="button" id="btnCancelModal" class="btn btn-ghost btn-sm">Volver</button>
+          <button type="submit" id="btnConfirmChange" class="btn btn-scarlett btn-sm">Confirmar</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="js/clientes.js"></script>
+</body>
+</html>
